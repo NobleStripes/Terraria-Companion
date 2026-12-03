@@ -126,25 +126,9 @@ The project includes an automated data validator at `scripts/validate-items.mjs`
 
 This validator runs automatically as part of `npm run build`.
 
-## Project Structure
+## AI Usage
 
-```
-public/           # Static assets (favicon/icon SVGs)
-scripts/          # Validation and maintenance scripts
-src/
-├── assets/       # App assets
-├── components/   # Shared UI and layout components
-├── data/         # Game data JSON + central typed exports
-├── hooks/        # Custom hooks (search, recipes, prefixes)
-├── lib/          # Utilities (search, prefix stat application)
-├── pages/        # Route-level page components
-├── store/        # Zustand stores (boss tracking state)
-├── styles/       # Global style layers
-└── types/        # TypeScript domain types
-server.js         # Standalone local server for production build
-start-server.bat  # Windows launcher for standalone server
-start-server.sh   # macOS/Linux launcher for standalone server
-```
+AI tools assisted with prototyping and debugging during development.
 
 ## Content & Trademarks
 
