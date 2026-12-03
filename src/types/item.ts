@@ -40,6 +40,7 @@ export interface Item {
   npcDrops?: string[]
   containerDrops?: string[]
   wikiSlug?: string
+  weaponStyle?: 'summon' | 'whip' | 'ranged' | 'yoyo'
   // Stats (optional, depending on item type)
   damage?: number
   defense?: number

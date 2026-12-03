@@ -3,11 +3,13 @@
 A second-screen browser reference for Terraria players. Look up items, track bosses, build loadouts, review boss prep, browse recommended builds by stage, and explore NPC/biome guides — all in one place.
 
 **App version:** 1.4.0  
-**Data version:** 1.4.5.6 (Bigger & Boulder)
+**Data version:** Terraria 1.4.6.2 (vanilla Desktop)
+
+The catalog and guides are a curated reference, not an exhaustive game database. See the [official Terraria 1.4.6 release notes](https://forums.terraria.org/index.php?threads/terraria-1-4-6-available-now.152563/) for the update and its hotfixes.
 
 ## Features
 
-- **Item Lookup** — Search 560+ items with fuzzy matching, view crafting recipes (crafts & used-in chains), inspect item stats/tool powers, filter by tracked wishlist/acquired boss drops, and plan recursive crafting paths with deterministic strategy modes
+- **Item Lookup** — Search 730+ items with fuzzy matching, view crafting recipes (crafts & used-in chains), inspect item stats/tool powers, filter by tracked wishlist/acquired boss drops, and plan recursive crafting paths with deterministic strategy modes
 - **Prefix System** — Select prefixes in Item Lookup to preview effective stat changes live (base → prefixed values)
 - **Boss Tracker** — All ~16 bosses with gear recommendations, strategy notes, readiness checklist state, and boss-drop wishlist/acquired tracking saved to localStorage
 - **Prep Guide** — Review arena setup, summon requirements, danger windows, buff stacks, execution notes, and per-boss readiness checklist controls in a filterable workflow
@@ -120,6 +122,7 @@ The project includes an automated data validator at `scripts/validate-items.mjs`
 - Armor must define `defense`
 - Summon/whip items must define `critChance: 0`
 - `manaCost` is explicit only for magic/summon items
+- Use `weaponStyle` when a weapon's name and stats do not identify its class or prefix category reliably, such as a zero-mana summon
 
 This validator runs automatically as part of `npm run build`.
 

@@ -202,7 +202,7 @@
     "name": "Witch Doctor",
     "description": "Sells Hardmode summoner items including flasks and staves.",
     "unlockCondition": "Defeat the Queen Bee",
-    "sells": ["Imbuing Station", "Flask of Venom", "Flask of Fire", "Flask of Cursed Flames", "Flask of Gold", "Flask of Ichor", "Flask of Nanites", "Flask of Party", "Pygmy Necklace", "Tiki Totem"],
+    "sells": ["Imbuing Station", "Flask of Venom", "Flask of Fire", "Flask of Cursed Flames", "Flask of Gold", "Flask of Ichor", "Flask of Nanites", "Flask of Party", "Pygmy Necklace", "Tiki Totem", "Giant Tiki (Jungle)"],
     "happiness": {
       "lovedBiomes": ["Jungle"],
       "likedBiomes": ["Hallow"],
@@ -238,7 +238,7 @@
     "name": "Stylist",
     "description": "Changes hairstyles and sells hair dye.",
     "unlockCondition": "Rescue her from a Spider Cave in the underground",
-    "sells": ["Hair Dye Remover", "Martian Hair Dye", "Team Hair Dye", "Speed Hair Dye", "Vital Hair Dye", "Mana Hair Dye", "Depth Hair Dye", "Life Hair Dye", "Time Hair Dye", "Biome Hair Dye", "Party Hair Dye", "Rainbow Hair Dye"],
+    "sells": ["Hair Dye Remover", "Martian Hair Dye", "Team Hair Dye", "Speed Hair Dye", "Vital Hair Dye", "Mana Hair Dye", "Depth Hair Dye", "Life Hair Dye", "Time Hair Dye", "Biome Hair Dye", "Party Hair Dye", "Rainbow Hair Dye", "Pretty Mirror (Graveyard)"],
     "happiness": {
       "lovedBiomes": ["Ocean"],
       "likedBiomes": ["Hallow"],

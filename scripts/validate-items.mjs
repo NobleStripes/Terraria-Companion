@@ -37,8 +37,10 @@ const summonOrWhipIds = new Set([
   440,
 ])
 
-const magicIds = new Set([36, 37, 38, 39, 40, 41, 150, 180, 192, 439])
-const manaAllowedIds = new Set([...summonOrWhipIds, ...magicIds])
+const magicIds = new Set([
+  36, 37, 38, 39, 40, 41, 150, 180, 192, 390, 439,
+  739, 740, 741, 742, 743, 744, 3377, 4062, 5432, 6152, 6153, 6154, 6155, 6173,
+])
 
 const seenIds = new Set()
 
@@ -113,13 +115,15 @@ for (const item of items) {
     }
   }
 
-  if (summonOrWhipIds.has(item.id)) {
+  const isSummonOrWhip = summonOrWhipIds.has(item.id) || item.weaponStyle === 'summon' || item.weaponStyle === 'whip'
+
+  if (isSummonOrWhip) {
     if (item.critChance !== 0) {
       errors.push(`[${item.id}] ${item.name}: critChance must be explicitly 0 for summon/whip items`)
     }
   }
 
-  if (manaAllowedIds.has(item.id)) {
+  if (isSummonOrWhip || magicIds.has(item.id)) {
     if (!isFiniteNumber(item.manaCost)) {
       errors.push(`[${item.id}] ${item.name}: manaCost must be explicitly set for magic/summon items`)
     }

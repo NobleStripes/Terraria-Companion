@@ -111,6 +111,12 @@ test('canApplyPrefix: summon weapon (critChance=0, manaCost>0) accepts summon pr
   assert.equal(canApplyPrefix(summon, summonPrefix), true)
 })
 
+test('canApplyPrefix: an explicit zero-mana summon accepts summon prefixes, not melee prefixes', () => {
+  const summon = makeWeapon({ name: 'Trusty Cattiva', weaponStyle: 'summon', manaCost: 0, critChance: 0 })
+  assert.equal(canApplyPrefix(summon, makePrefix({ weaponCategories: ['summon'] })), true)
+  assert.equal(canApplyPrefix(summon, makePrefix({ weaponCategories: ['melee-swing'] })), false)
+})
+
 test('canApplyPrefix: magic weapon (manaCost>0, critChance>0) does not accept summon prefix', () => {
   const magic = makeWeapon({ name: 'Space Gun', critChance: 4, manaCost: 7, damage: 15 })
   const summonPrefix = makePrefix({ weaponCategories: ['summon'] })

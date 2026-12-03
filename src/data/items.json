@@ -594,7 +594,7 @@
     "name": "Last Prism",
     "type": "weapon",
     "rarity": "red",
-    "tooltip": "Fires a beam of pure light.",
+    "tooltip": "Channels converging beams. The beam fades while insufficient mana slows its fire rate.",
     "sources": [
       "Moon Lord (drop)"
     ],
@@ -1275,12 +1275,13 @@
     "name": "Ankh Shield",
     "type": "accessory",
     "rarity": "pink",
-    "tooltip": "Provides immunity to most debuffs.",
+    "tooltip": "Grants knockback and burning-block immunity and protects against many debuffs.",
     "sources": [
       "Crafted"
     ],
     "wikiSlug": "Ankh_Shield",
-    "progressionTier": "early-game"
+    "progressionTier": "early-game",
+    "defense": 5
   },
   {
     "id": 91,
@@ -2418,17 +2419,18 @@
     "name": "Blade Staff",
     "type": "weapon",
     "rarity": "pink",
-    "tooltip": "Summons Enchanted Swords.",
+    "tooltip": "Summons Enchanted Daggers with 25 armor penetration; they lose one-third of flat whip-tag damage.",
     "sources": [
       "Queen Slime (drop)"
     ],
     "wikiSlug": "Blade_Staff",
-    "damage": 30,
-    "useTime": 30,
-    "knockback": 2,
-    "manaCost": 10,
+    "damage": 6,
+    "useTime": 36,
+    "knockback": 0,
+    "manaCost": 0,
     "critChance": 0,
-    "progressionTier": "early-game"
+    "progressionTier": "early-hardmode",
+    "weaponStyle": "summon"
   },
   {
     "id": 178,
@@ -2483,15 +2485,15 @@
     "id": 181,
     "name": "Cobwhip",
     "type": "weapon",
-    "rarity": "white",
-    "tooltip": "A whip made of cobwebs. Summons a spider tag effect on hit.",
+    "rarity": "blue",
+    "tooltip": "Marks enemies and summons a spider; the spider cannot reapply the whip tag.",
     "sources": [
       "Crafted"
     ],
     "wikiSlug": "Cobwhip",
-    "damage": 10,
-    "useTime": 30,
-    "knockback": 2,
+    "damage": 9,
+    "useTime": 35,
+    "knockback": 0.7,
     "critChance": 0,
     "manaCost": 0,
     "progressionTier": "early-game"
@@ -2500,15 +2502,15 @@
     "id": 182,
     "name": "Slime Whip",
     "type": "weapon",
-    "rarity": "white",
-    "tooltip": "Leaves a slime blob on hit that slows enemies.",
+    "rarity": "blue",
+    "tooltip": "Leaves slime on enemies. Base damage is 15 outside Skyblock worlds.",
     "sources": [
       "Crafted"
     ],
     "wikiSlug": "Slime_Whip",
-    "damage": 13,
+    "damage": 15,
     "useTime": 30,
-    "knockback": 2,
+    "knockback": 1,
     "critChance": 0,
     "manaCost": 0,
     "progressionTier": "early-game"
@@ -2569,24 +2571,25 @@
     "name": "Vulgar Display of Flower",
     "type": "weapon",
     "rarity": "lime",
-    "tooltip": "Releases spores that home in on tagged enemies.",
+    "tooltip": "Minion hits on marked enemies release homing petals whose damage scales with the triggering hit.",
     "sources": [
       "Plantera (drop)"
     ],
     "wikiSlug": "Vulgar_Display_of_Flower",
-    "damage": 78,
+    "damage": 50,
     "useTime": 20,
     "knockback": 5,
     "critChance": 0,
     "manaCost": 0,
-    "progressionTier": "early-hardmode"
+    "progressionTier": "early-hardmode",
+    "weaponStyle": "whip"
   },
   {
     "id": 187,
     "name": "Electric Eel",
     "type": "weapon",
     "rarity": "cyan",
-    "tooltip": "Shoots lightning bolts that chain between tagged enemies.",
+    "tooltip": "Primes targets for lightning that minion hits can discharge, resonating with nearby enemies.",
     "sources": [
       "Duke Fishron (drop)"
     ],
@@ -2596,14 +2599,15 @@
     "knockback": 5,
     "critChance": 0,
     "manaCost": 0,
-    "progressionTier": "early-game"
+    "progressionTier": "early-game",
+    "weaponStyle": "whip"
   },
   {
     "id": 188,
     "name": "Constellation",
     "type": "weapon",
     "rarity": "red",
-    "tooltip": "Summons stardust explosions on the last enemy hit.",
+    "tooltip": "Marks enemies with cosmic energy. Minion hits build toward a burst of homing stars that cannot reapply the whip tag.",
     "sources": [
       "Crafted (Stardust Fragment)"
     ],
@@ -2613,14 +2617,15 @@
     "knockback": 2,
     "critChance": 0,
     "manaCost": 0,
-    "progressionTier": "endgame"
+    "progressionTier": "endgame",
+    "weaponStyle": "whip"
   },
   {
     "id": 189,
     "name": "Possession",
     "type": "weapon",
     "rarity": "red",
-    "tooltip": "Briefly possesses the last struck enemy to fight for you.",
+    "tooltip": "Conjures extra whips that can apply its summon tag and fires eye beams that use summon damage.",
     "sources": [
       "Moon Lord (drop)"
     ],
@@ -2630,7 +2635,8 @@
     "knockback": 5,
     "critChance": 0,
     "manaCost": 0,
-    "progressionTier": "endgame"
+    "progressionTier": "endgame",
+    "weaponStyle": "whip"
   },
   {
     "id": 190,
@@ -2654,7 +2660,7 @@
     "name": "Barrel Launcher",
     "type": "weapon",
     "rarity": "blue",
-    "tooltip": "Launches explosive barrels. Dead Cells crossover item.",
+    "tooltip": "Fires explosive barrels that gain damage when they bounce.",
     "sources": [
       "Blood Moon (Dead Cells crossover)",
       "Traveling Merchant"
@@ -2704,19 +2710,20 @@
     "id": 194,
     "name": "Barnacle Staff",
     "type": "weapon",
-    "rarity": "green",
-    "tooltip": "Summons floating Barnacle sentries that spit poison.",
+    "rarity": "light-red",
+    "tooltip": "Summons a floating or ceiling-mounted sentry that spits poison.",
     "sources": [
-      "Blood Moon (Dead Cells crossover)",
-      "Traveling Merchant"
+      "Fished in the Hardmode Jungle",
+      "Dead Cells crossover"
     ],
     "wikiSlug": "Barnacle_Staff",
-    "damage": 28,
+    "damage": 33,
     "useTime": 30,
-    "knockback": 2,
-    "manaCost": 10,
+    "knockback": 7.5,
+    "manaCost": 0,
     "critChance": 0,
-    "progressionTier": "early-game"
+    "progressionTier": "early-hardmode",
+    "weaponStyle": "summon"
   },
   {
     "id": 195,
@@ -2736,43 +2743,45 @@
     "name": "Cattiva",
     "type": "weapon",
     "rarity": "pink",
-    "tooltip": "Summons Cattiva to fight for you. A lovely pal that also helps your mining efforts. Right click to pet it!",
+    "tooltip": "Summons Cattiva to fight and help with mining. Upgrade it with a Kinship Peach.",
     "sources": [
-      "Rescue distressed Cattiva guarded by Goblin Archers on grass, jungle grass, snow, or ice during daytime",
+      "Rescue a distressed Pal during the daytime event; if only one base Pal is in your inventory, the other one appears.",
       "Palworld crossover"
     ],
     "wikiSlug": "Cattiva",
-    "damage": 9,
+    "damage": 11,
     "useTime": 15,
     "knockback": 2,
-    "manaCost": 10,
+    "manaCost": 0,
     "critChance": 0,
-    "progressionTier": "early-game"
+    "progressionTier": "early-game",
+    "weaponStyle": "summon"
   },
   {
     "id": 197,
     "name": "Foxparks",
     "type": "weapon",
     "rarity": "light-red",
-    "tooltip": "Summons Foxparks to fight for you. Left click to use Foxparks' Huggy Fire skill, shooting flames! Right click to pet it!",
+    "tooltip": "Summons Foxparks to fight with Huggy Fire. Upgrade it with a Kinship Peach.",
     "sources": [
-      "Rescue distressed Foxparks guarded by Goblin Archers on grass, jungle grass, snow, or ice during daytime",
+      "Rescue a distressed Pal during the daytime event; if only one base Pal is in your inventory, the other one appears.",
       "Palworld crossover"
     ],
     "wikiSlug": "Foxparks",
     "damage": 20,
     "useTime": 15,
     "knockback": 3,
-    "manaCost": 10,
+    "manaCost": 0,
     "critChance": 0,
-    "progressionTier": "early-game"
+    "progressionTier": "early-game",
+    "weaponStyle": "summon"
   },
   {
     "id": 198,
     "name": "Digtoise",
     "type": "tool",
     "rarity": "white",
-    "tooltip": "Summons Digtoise to follow you and mine 3 blocks at a time in the direction you send it.",
+    "tooltip": "Summons a mining companion that despawns when it enters Shimmer. Upgrade it with a Little Kinship Peach.",
     "sources": [
       "Rarely found as Sleeping Digtoise in the Underground Desert",
       "Sleeping Digtoise has a 1/30 chance to replace Antlion Eggs during world generation and a 1/100 chance when they regrow"
@@ -2788,7 +2797,7 @@
     "name": "Chillet",
     "type": "accessory",
     "rarity": "blue",
-    "tooltip": "Summons Chillet for a ride! Empowers your attacks while mounted. Double tap a direction to use Rocket Slam! Right click to pet it!",
+    "tooltip": "Summons a Chillet mount with a Rocket Slam dash. Upgrade it with a Little Kinship Peach.",
     "sources": [
       "Huge Dragon Egg (50% chance)",
       "Palworld crossover"
@@ -2801,7 +2810,7 @@
     "name": "Chillet Ignis",
     "type": "accessory",
     "rarity": "pink",
-    "tooltip": "Summons Chillet Ignis for a ride! Empowers your attacks while mounted. Double tap a direction to use Rocket Slam! Right click to pet it!",
+    "tooltip": "Summons a Chillet Ignis mount with a Rocket Slam dash. Upgrade it with a Little Kinship Peach.",
     "sources": [
       "Huge Dragon Egg (50% chance)",
       "Palworld crossover"
@@ -2876,7 +2885,7 @@
     "name": "Fallen Star",
     "type": "material",
     "rarity": "white",
-    "tooltip": "Falls from the sky at night. Used in many crafting recipes.",
+    "tooltip": "Use in crafting; picking one up with a magic weapon held can also grant Mana Surge.",
     "sources": [
       "Falls at night"
     ],
@@ -5163,13 +5172,14 @@
     "id": 371,
     "name": "Magic Cuffs",
     "type": "accessory",
-    "rarity": "blue",
-    "tooltip": "Magic Cuffs.",
+    "rarity": "green",
+    "tooltip": "Adds 40 maximum mana and restores mana when you take damage.",
     "sources": [
-      "Item catalog"
+      "Crafted at a Tinkerer's Workshop"
     ],
-    "progressionTier": "early-game",
-    "wikiSlug": "Magic_Cuffs"
+    "progressionTier": "pre-hardmode",
+    "wikiSlug": "Magic_Cuffs",
+    "defense": 2
   },
   {
     "id": 372,
@@ -5378,12 +5388,16 @@
     "name": "Magma Stone",
     "type": "accessory",
     "rarity": "blue",
-    "tooltip": "Magma Stone.",
+    "tooltip": "Melee hits inflict Hellfire; combines with Snapping Stone.",
     "sources": [
-      "Item catalog"
+      "Hellbat or Lava Bat (drop)"
     ],
     "progressionTier": "early-game",
-    "wikiSlug": "Magma_Stone"
+    "wikiSlug": "Magma_Stone",
+    "enemyDrops": [
+      "Hellbat",
+      "Lava Bat"
+    ]
   },
   {
     "id": 387,
@@ -5429,17 +5443,19 @@
     "id": 390,
     "name": "Flower of Fire",
     "type": "weapon",
-    "rarity": "blue",
-    "tooltip": "Flower of Fire.",
+    "rarity": "orange",
+    "tooltip": "Fires a bouncing fireball that can ignite enemies.",
     "sources": [
-      "Item catalog"
+      "Shadow Chests",
+      "Obsidian Lock Boxes"
     ],
-    "damage": 1,
-    "knockback": 1,
+    "damage": 48,
+    "knockback": 5.5,
     "critChance": 4,
-    "useTime": 20,
-    "progressionTier": "early-game",
-    "wikiSlug": "Flower_of_Fire"
+    "useTime": 16,
+    "progressionTier": "pre-hardmode",
+    "wikiSlug": "Flower_of_Fire",
+    "manaCost": 9
   },
   {
     "id": 391,
@@ -5503,16 +5519,16 @@
     "id": 395,
     "name": "Amarok",
     "type": "weapon",
-    "rarity": "blue",
-    "tooltip": "Amarok.",
+    "rarity": "light-red",
+    "tooltip": "A yoyo that can inflict Frostbite.",
     "sources": [
-      "Item catalog"
+      "Enemies in Hardmode Snow and Ice biomes (0.33% drop)"
     ],
-    "damage": 1,
-    "knockback": 1,
+    "damage": 47,
+    "knockback": 2.8,
     "critChance": 4,
-    "useTime": 20,
-    "progressionTier": "early-game",
+    "useTime": 25,
+    "progressionTier": "early-hardmode",
     "wikiSlug": "Amarok"
   },
   {
@@ -5769,7 +5785,7 @@
     "name": "Mana Flower",
     "type": "accessory",
     "rarity": "blue",
-    "tooltip": "Mana Flower.",
+    "tooltip": "Automatically uses mana potions and reduces mana costs. Its upgrades do not stack their cost reductions with each other.",
     "sources": [
       "Item catalog"
     ],
@@ -5793,16 +5809,16 @@
     "id": 415,
     "name": "Possessed Hatchet",
     "type": "weapon",
-    "rarity": "blue",
-    "tooltip": "Possessed Hatchet.",
+    "rarity": "lime",
+    "tooltip": "Throws a homing hatchet that briefly inflicts Hemorrhage.",
     "sources": [
-      "Item catalog"
+      "Golem (drop)"
     ],
-    "damage": 1,
-    "knockback": 1,
+    "damage": 80,
+    "knockback": 5,
     "critChance": 4,
-    "useTime": 20,
-    "progressionTier": "early-game",
+    "useTime": 14,
+    "progressionTier": "endgame",
     "wikiSlug": "Possessed_Hatchet"
   },
   {
@@ -5810,7 +5826,7 @@
     "name": "Shroomite Armor",
     "type": "armor",
     "rarity": "blue",
-    "tooltip": "Shroomite Armor.",
+    "tooltip": "Ranged armor whose stealth can build while attacking or moving below top speed; full stealth grants up to 50% bonus ranged damage.",
     "sources": [
       "Item catalog"
     ],
@@ -5883,17 +5899,22 @@
     "id": 421,
     "name": "Xeno Staff",
     "type": "weapon",
-    "rarity": "blue",
-    "tooltip": "Xeno Staff.",
+    "rarity": "yellow",
+    "tooltip": "Summons a UFO that attacks with fast lasers.",
     "sources": [
-      "Item catalog"
+      "Martian Saucer (16.67% drop) during Martian Madness"
     ],
-    "damage": 1,
-    "knockback": 1,
-    "critChance": 4,
-    "useTime": 20,
-    "progressionTier": "early-game",
-    "wikiSlug": "Xeno_Staff"
+    "damage": 36,
+    "knockback": 2,
+    "critChance": 0,
+    "useTime": 36,
+    "progressionTier": "endgame",
+    "wikiSlug": "Xeno_Staff",
+    "manaCost": 0,
+    "weaponStyle": "summon",
+    "enemyDrops": [
+      "Martian Saucer"
+    ]
   },
   {
     "id": 422,
@@ -6573,7 +6594,7 @@
     "name": "Pirate Staff",
     "type": "weapon",
     "rarity": "pink",
-    "tooltip": "Summons pirates to fight for you",
+    "tooltip": "Summons pirates that can use extra jumps and grapple after enemies.",
     "sources": [
       "0.1% drop from regular pirates during the Pirate Invasion",
       "0.4% drop from Pirate Captains and 6.67% drop from the Flying Dutchman",
@@ -6588,7 +6609,10 @@
       "Flying Dutchman",
       "Pirate Captain",
       "Pirate Invasion enemies"
-    ]
+    ],
+    "weaponStyle": "summon",
+    "critChance": 0,
+    "manaCost": 0
   },
   {
     "id": 468,
@@ -6740,7 +6764,7 @@
     "name": "Cascade",
     "type": "weapon",
     "rarity": "orange",
-    "tooltip": "One Drop crossover yoyo that can inflict On Fire!",
+    "tooltip": "A yoyo that can ignite enemies and triggers an explosion every second hit.",
     "sources": [
       "0.25% drop from enemies in or near the Underworld after Skeletron and before Hardmode",
       "Drops only from enemies that also drop at least 1 coin",
@@ -6754,34 +6778,36 @@
     "progressionTier": "pre-hardmode",
     "enemyDrops": [
       "Underworld enemies"
-    ]
+    ],
+    "weaponStyle": "yoyo"
   },
   {
     "id": 477,
     "name": "Format:C",
     "type": "weapon",
-    "rarity": "orange",
-    "tooltip": "One Drop crossover yoyo.",
+    "rarity": "pink",
+    "tooltip": "A yoyo whose critical strikes deal 250% damage.",
     "sources": [
-      "Purchased from the Skeleton Merchant for 20 during moon phases 5 to 8",
+      "Crafted at a Mythril or Orichalcum Anvil after Skeletron Prime",
       "One Drop crossover"
     ],
     "wikiSlug": "Format:C",
-    "damage": 39,
+    "damage": 40,
     "knockback": 3.25,
-    "critChance": 4,
+    "critChance": 24,
     "useTime": 25,
     "progressionTier": "early-hardmode",
     "npcDrops": [
       "Skeleton Merchant"
-    ]
+    ],
+    "weaponStyle": "yoyo"
   },
   {
     "id": 478,
     "name": "Gradient",
     "type": "weapon",
-    "rarity": "orange",
-    "tooltip": "One Drop crossover yoyo.",
+    "rarity": "light-red",
+    "tooltip": "A Hardmode yoyo with a gradient trail and increased travel speed.",
     "sources": [
       "Purchased from the Skeleton Merchant for 20 during moon phases 1 to 4",
       "One Drop crossover"
@@ -6794,31 +6820,33 @@
     "progressionTier": "early-hardmode",
     "npcDrops": [
       "Skeleton Merchant"
-    ]
+    ],
+    "weaponStyle": "yoyo"
   },
   {
     "id": 479,
     "name": "Chik",
     "type": "weapon",
     "rarity": "light-red",
-    "tooltip": "One Drop crossover yoyo.",
+    "tooltip": "Every third hit deals double damage and scatters crystal shards.",
     "sources": [
       "Crafted from Wooden Yoyo, 15 Crystal Shards, and 10 Souls of Light at a Mythril or Orichalcum Anvil",
       "One Drop crossover"
     ],
     "wikiSlug": "Chik",
-    "damage": 39,
+    "damage": 34,
     "knockback": 3.3,
     "critChance": 4,
     "useTime": 25,
-    "progressionTier": "early-hardmode"
+    "progressionTier": "early-hardmode",
+    "weaponStyle": "yoyo"
   },
   {
     "id": 480,
     "name": "Yelets",
     "type": "weapon",
     "rarity": "lime",
-    "tooltip": "One Drop crossover yoyo.",
+    "tooltip": "A Jungle yoyo that briefly inflicts Acid Venom.",
     "sources": [
       "0.5% drop from enemies in the Jungle and Underground Jungle after defeating one mechanical boss",
       "Includes enemies in the Jungle Temple",
@@ -6832,7 +6860,8 @@
     "progressionTier": "early-hardmode",
     "enemyDrops": [
       "Jungle and Underground Jungle enemies"
-    ]
+    ],
+    "weaponStyle": "yoyo"
   },
   {
     "id": 481,
@@ -6888,7 +6917,7 @@
     "name": "Ale Tosser",
     "type": "weapon",
     "rarity": "green",
-    "tooltip": "69% chance to save ammo",
+    "tooltip": "Uses Ale for ranged attacks; Tipsy increases its damage by 10% and its critical chance by 5 percentage points.",
     "sources": [
       "12.5% drop from the Tavernkeep",
       "Consumes Ale as ammo and always inflicts Tipsy on players and NPCs",
@@ -6902,7 +6931,8 @@
     "progressionTier": "pre-hardmode",
     "npcDrops": [
       "Tavernkeep"
-    ]
+    ],
+    "weaponStyle": "ranged"
   },
   {
     "id": 485,
@@ -7037,7 +7067,7 @@
     "name": "Lightning Aura Rod",
     "type": "weapon",
     "rarity": "orange",
-    "tooltip": "Summons a sentry. An aura that repeatedly zaps enemies that go inside. Aura damage penetrates enemy defense. Hits quickly at the expense of 50% tag damage. Costs 10 Etherian Mana per use while defending an Eternia Crystal.",
+    "tooltip": "Summons an aura sentry that rapidly damages enemies, ignores defense, and applies full whip-tag damage. Costs 10 Etherian Mana during Old One's Army.",
     "sources": [
       "Purchased from the Tavernkeep for 5 Defender Medals",
       "Cannot be used outside Old One's Army until the event has been completed once",
@@ -7050,14 +7080,17 @@
     "progressionTier": "pre-hardmode",
     "npcDrops": [
       "Tavernkeep"
-    ]
+    ],
+    "weaponStyle": "summon",
+    "critChance": 0,
+    "manaCost": 0
   },
   {
     "id": 493,
     "name": "Lightning Aura Cane",
     "type": "weapon",
     "rarity": "pink",
-    "tooltip": "Summons a sentry. An aura that repeatedly zaps enemies that go inside. Aura damage penetrates enemy defense. Hits quickly at the expense of 50% tag damage. Costs 10 Etherian Mana per use while defending an Eternia Crystal.",
+    "tooltip": "Summons an aura sentry that rapidly damages enemies, ignores defense, and applies full whip-tag damage. Costs 10 Etherian Mana during Old One's Army.",
     "sources": [
       "Purchased from the Tavernkeep for 15 Defender Medals after defeating one mechanical boss",
       "Upgraded Tier 2 Lightning Aura sentry summon",
@@ -7070,14 +7103,17 @@
     "progressionTier": "early-hardmode",
     "npcDrops": [
       "Tavernkeep"
-    ]
+    ],
+    "weaponStyle": "summon",
+    "critChance": 0,
+    "manaCost": 0
   },
   {
     "id": 494,
     "name": "Lightning Aura Staff",
     "type": "weapon",
     "rarity": "yellow",
-    "tooltip": "Summons a sentry. An aura that repeatedly zaps enemies that go inside. Aura damage penetrates enemy defense. Hits quickly at the expense of 50% tag damage. Costs 10 Etherian Mana per use while defending an Eternia Crystal.",
+    "tooltip": "Summons an aura sentry that rapidly damages enemies, ignores defense, and applies full whip-tag damage. Costs 10 Etherian Mana during Old One's Army.",
     "sources": [
       "Purchased from the Tavernkeep for 60 Defender Medals after defeating Golem",
       "Upgraded Tier 3 Lightning Aura sentry summon",
@@ -7090,7 +7126,10 @@
     "progressionTier": "endgame",
     "npcDrops": [
       "Tavernkeep"
-    ]
+    ],
+    "weaponStyle": "summon",
+    "critChance": 0,
+    "manaCost": 0
   },
   {
     "id": 495,
@@ -8222,7 +8261,7 @@
     "name": "Sleepy Octopod",
     "type": "weapon",
     "rarity": "pink",
-    "tooltip": "Charges power as it is swung to smash enemies",
+    "tooltip": "Swings in a full arc and can smash in midair; the smash has increased critical chance.",
     "sources": [
       "10% drop from Ogre during Old One's Army Tier 2 and 5% during Tier 3",
       "Expert Mode Tier 2 drop chance is 20%",
@@ -8306,7 +8345,7 @@
     "name": "Sky Dragon's Fury",
     "type": "weapon",
     "rarity": "yellow",
-    "tooltip": "Right click while holding for an alternate attack!",
+    "tooltip": "Swings in a full arc; its alternate attack launches electric projectiles.",
     "sources": [
       "25% drop from Betsy during Old One's Army Tier 3",
       "Dungeon Defenders 2 crossover"
@@ -9080,16 +9119,17 @@
     "name": "Book of Skulls",
     "type": "weapon",
     "rarity": "green",
-    "tooltip": "Fires a flaming skull projectile.",
+    "tooltip": "Fires homing skulls that pierce enemies and can travel briefly through blocks.",
     "sources": [
       "Skeletron (drop)"
     ],
     "wikiSlug": "Book_of_Skulls",
-    "damage": 16,
-    "knockback": 6,
+    "damage": 29,
+    "knockback": 3.5,
     "critChance": 4,
-    "useTime": 28,
-    "progressionTier": "pre-hardmode"
+    "useTime": 32,
+    "progressionTier": "pre-hardmode",
+    "manaCost": 18
   },
   {
     "id": 5433,
@@ -9376,7 +9416,7 @@
     "name": "Starlight",
     "type": "weapon",
     "rarity": "yellow",
-    "tooltip": "Conjures beams of starlight on enemies.",
+    "tooltip": "Conjures short-range light beams whose reach scales with melee attack speed.",
     "sources": [
       "Empress of Light (drop)"
     ],
@@ -9487,6 +9527,1375 @@
       "Moon Lord (drop)"
     ],
     "wikiSlug": "Greater_Healing_Potion",
+    "progressionTier": "endgame"
+  },
+  {
+    "id": 7001,
+    "name": "Daybloom",
+    "type": "material",
+    "rarity": "white",
+    "tooltip": "Crafting material.",
+    "sources": [
+      "Harvested from grass in the Forest and Hallow"
+    ],
+    "wikiSlug": "Daybloom",
+    "progressionTier": "early-game"
+  },
+  {
+    "id": 7002,
+    "name": "Moonglow",
+    "type": "material",
+    "rarity": "white",
+    "tooltip": "Crafting material.",
+    "sources": [
+      "Harvested from Jungle grass"
+    ],
+    "wikiSlug": "Moonglow",
+    "progressionTier": "early-game"
+  },
+  {
+    "id": 7003,
+    "name": "Vine",
+    "type": "material",
+    "rarity": "white",
+    "tooltip": "Crafting material.",
+    "sources": [
+      "Man Eater (drop)"
+    ],
+    "wikiSlug": "Vine",
+    "progressionTier": "early-game",
+    "enemyDrops": [
+      "Man Eater"
+    ]
+  },
+  {
+    "id": 7004,
+    "name": "Clay Block",
+    "type": "material",
+    "rarity": "white",
+    "tooltip": "Crafting material.",
+    "sources": [
+      "Mined near the surface and underground"
+    ],
+    "wikiSlug": "Clay_Block",
+    "progressionTier": "early-game"
+  },
+  {
+    "id": 7005,
+    "name": "Blinkroot",
+    "type": "material",
+    "rarity": "white",
+    "tooltip": "Crafting material.",
+    "sources": [
+      "Harvested from bare Dirt or Mud Blocks"
+    ],
+    "wikiSlug": "Blinkroot",
+    "progressionTier": "early-game"
+  },
+  {
+    "id": 7006,
+    "name": "Lesser Healing Potion",
+    "type": "consumable",
+    "rarity": "white",
+    "tooltip": "Restores 50 life.",
+    "sources": [
+      "Crafted at a Placed Bottle",
+      "Sold by the Merchant",
+      "Pots and chests"
+    ],
+    "wikiSlug": "Lesser_Healing_Potion",
+    "progressionTier": "early-game"
+  },
+  {
+    "id": 7007,
+    "name": "Nature's Gift",
+    "type": "accessory",
+    "rarity": "orange",
+    "tooltip": "Reduces mana cost by 6%.",
+    "sources": [
+      "Harvested in the Underground Jungle"
+    ],
+    "wikiSlug": "Nature%27s_Gift",
+    "progressionTier": "pre-hardmode"
+  },
+  {
+    "id": 7008,
+    "name": "Feather",
+    "type": "material",
+    "rarity": "white",
+    "tooltip": "Crafting material.",
+    "sources": [
+      "Harpy (drop)"
+    ],
+    "wikiSlug": "Feather",
+    "progressionTier": "early-game",
+    "enemyDrops": [
+      "Harpy"
+    ]
+  },
+  {
+    "id": 7009,
+    "name": "Cobalt Shield",
+    "type": "accessory",
+    "rarity": "green",
+    "tooltip": "Grants knockback immunity.",
+    "sources": [
+      "Locked Gold Chests",
+      "Golden Lock Boxes"
+    ],
+    "wikiSlug": "Cobalt_Shield",
+    "progressionTier": "pre-hardmode",
+    "defense": 1
+  },
+  {
+    "id": 7010,
+    "name": "Band of Starpower",
+    "type": "accessory",
+    "rarity": "blue",
+    "tooltip": "Adds 40 maximum mana.",
+    "sources": [
+      "Shadow Orbs",
+      "Corrupt Crates and Defiled Crates",
+      "Crafted at a Tinkerer's Workshop in Ecto Mist"
+    ],
+    "wikiSlug": "Band_of_Starpower",
+    "progressionTier": "early-game"
+  },
+  {
+    "id": 7011,
+    "name": "Book",
+    "type": "material",
+    "rarity": "white",
+    "tooltip": "Crafting material.",
+    "sources": [
+      "Dungeon shelves",
+      "Dungeon Crates and Stockade Crates",
+      "Sold by the Wizard"
+    ],
+    "wikiSlug": "Book",
+    "progressionTier": "pre-hardmode"
+  },
+  {
+    "id": 7012,
+    "name": "Amethyst",
+    "type": "material",
+    "rarity": "white",
+    "tooltip": "Crafting material.",
+    "sources": [
+      "Mined underground",
+      "Extractinator",
+      "Harvested from gem trees"
+    ],
+    "wikiSlug": "Amethyst",
+    "progressionTier": "early-game"
+  },
+  {
+    "id": 7013,
+    "name": "Topaz",
+    "type": "material",
+    "rarity": "white",
+    "tooltip": "Crafting material.",
+    "sources": [
+      "Mined underground",
+      "Extractinator",
+      "Harvested from gem trees"
+    ],
+    "wikiSlug": "Topaz",
+    "progressionTier": "early-game"
+  },
+  {
+    "id": 7014,
+    "name": "Sapphire",
+    "type": "material",
+    "rarity": "white",
+    "tooltip": "Crafting material.",
+    "sources": [
+      "Mined underground",
+      "Extractinator",
+      "Harvested from gem trees"
+    ],
+    "wikiSlug": "Sapphire",
+    "progressionTier": "early-game"
+  },
+  {
+    "id": 7015,
+    "name": "Emerald",
+    "type": "material",
+    "rarity": "white",
+    "tooltip": "Crafting material.",
+    "sources": [
+      "Mined underground",
+      "Extractinator",
+      "Harvested from gem trees"
+    ],
+    "wikiSlug": "Emerald",
+    "progressionTier": "early-game"
+  },
+  {
+    "id": 7016,
+    "name": "Ruby",
+    "type": "material",
+    "rarity": "white",
+    "tooltip": "Crafting material.",
+    "sources": [
+      "Mined underground",
+      "Extractinator",
+      "Harvested from gem trees"
+    ],
+    "wikiSlug": "Ruby",
+    "progressionTier": "early-game"
+  },
+  {
+    "id": 7017,
+    "name": "Diamond",
+    "type": "material",
+    "rarity": "white",
+    "tooltip": "Crafting material.",
+    "sources": [
+      "Mined underground",
+      "Extractinator",
+      "Harvested from gem trees"
+    ],
+    "wikiSlug": "Diamond",
+    "progressionTier": "early-game"
+  },
+  {
+    "id": 3380,
+    "name": "Sturdy Fossil",
+    "type": "material",
+    "rarity": "blue",
+    "tooltip": "Crafting material.",
+    "sources": [
+      "Extractinate Desert Fossils",
+      "Oasis Crates and Mirage Crates",
+      "Tomb Crawler or Basilisk (drop)"
+    ],
+    "wikiSlug": "Sturdy_Fossil",
+    "progressionTier": "pre-hardmode",
+    "enemyDrops": [
+      "Tomb Crawler",
+      "Basilisk"
+    ]
+  },
+  {
+    "id": 2161,
+    "name": "Frost Core",
+    "type": "material",
+    "rarity": "pink",
+    "tooltip": "Crafting material.",
+    "sources": [
+      "Ice Golem (drop) during a Hardmode Blizzard"
+    ],
+    "wikiSlug": "Frost_Core",
+    "progressionTier": "early-hardmode",
+    "enemyDrops": [
+      "Ice Golem"
+    ]
+  },
+  {
+    "id": 7018,
+    "name": "Light Shard",
+    "type": "material",
+    "rarity": "green",
+    "tooltip": "Crafting material.",
+    "sources": [
+      "Light Mummy, Dreamer Ghoul, or Crystal Thresher (drop)"
+    ],
+    "wikiSlug": "Light_Shard",
+    "progressionTier": "early-hardmode",
+    "enemyDrops": [
+      "Light Mummy",
+      "Dreamer Ghoul",
+      "Crystal Thresher"
+    ]
+  },
+  {
+    "id": 7019,
+    "name": "Dark Shard",
+    "type": "material",
+    "rarity": "green",
+    "tooltip": "Crafting material.",
+    "sources": [
+      "Dark Mummy, Tainted Ghoul, Vile Ghoul, Bone Biter, or Flesh Reaver (drop)"
+    ],
+    "wikiSlug": "Dark_Shard",
+    "progressionTier": "early-hardmode",
+    "enemyDrops": [
+      "Dark Mummy",
+      "Tainted Ghoul",
+      "Vile Ghoul",
+      "Bone Biter",
+      "Flesh Reaver"
+    ]
+  },
+  {
+    "id": 3783,
+    "name": "Forbidden Fragment",
+    "type": "material",
+    "rarity": "pink",
+    "tooltip": "Crafting material.",
+    "sources": [
+      "Sand Elemental (drop) in a Hardmode Sandstorm"
+    ],
+    "wikiSlug": "Forbidden_Fragment",
+    "progressionTier": "early-hardmode",
+    "enemyDrops": [
+      "Sand Elemental"
+    ]
+  },
+  {
+    "id": 3467,
+    "name": "Luminite Bar",
+    "type": "material",
+    "rarity": "red",
+    "tooltip": "Crafting material.",
+    "sources": [
+      "Crafted at an Ancient Manipulator"
+    ],
+    "wikiSlug": "Luminite_Bar",
+    "progressionTier": "endgame"
+  },
+  {
+    "id": 1291,
+    "name": "Life Fruit",
+    "type": "consumable",
+    "rarity": "lime",
+    "tooltip": "Permanently adds 5 maximum life, up to 500.",
+    "sources": [
+      "Underground Jungle after defeating a mechanical boss"
+    ],
+    "wikiSlug": "Life_Fruit",
+    "progressionTier": "early-hardmode"
+  },
+  {
+    "id": 4009,
+    "name": "Apple",
+    "type": "consumable",
+    "rarity": "blue",
+    "tooltip": "Grants Well Fed for 5 minutes.",
+    "sources": [
+      "Shake Forest trees"
+    ],
+    "wikiSlug": "Apple",
+    "progressionTier": "early-game"
+  },
+  {
+    "id": 3015,
+    "name": "Putrid Scent",
+    "type": "accessory",
+    "rarity": "light-purple",
+    "tooltip": "Increases damage and critical chance by 5% and reduces aggro.",
+    "sources": [
+      "Corrupt Mimic (20% drop)"
+    ],
+    "wikiSlug": "Putrid_Scent",
+    "progressionTier": "early-hardmode",
+    "enemyDrops": [
+      "Corrupt Mimic"
+    ]
+  },
+  {
+    "id": 4002,
+    "name": "Molten Quiver",
+    "type": "accessory",
+    "rarity": "pink",
+    "tooltip": "Converts wooden arrows to flaming arrows and retains the Magic Quiver bonuses.",
+    "sources": [
+      "Crafted at a Tinkerer's Workshop"
+    ],
+    "wikiSlug": "Molten_Quiver",
+    "progressionTier": "early-hardmode"
+  },
+  {
+    "id": 535,
+    "name": "Philosopher's Stone",
+    "type": "accessory",
+    "rarity": "light-red",
+    "tooltip": "Reduces Potion Sickness from 60 to 45 seconds.",
+    "sources": [
+      "Mimic (drop)"
+    ],
+    "wikiSlug": "Philosopher%27s_Stone",
+    "progressionTier": "early-hardmode",
+    "enemyDrops": [
+      "Mimic"
+    ]
+  },
+  {
+    "id": 532,
+    "name": "Star Cloak",
+    "type": "accessory",
+    "rarity": "light-red",
+    "tooltip": "Calls down three stars when you take damage.",
+    "sources": [
+      "Mimic (drop)"
+    ],
+    "wikiSlug": "Star_Cloak",
+    "progressionTier": "early-hardmode",
+    "enemyDrops": [
+      "Mimic"
+    ]
+  },
+  {
+    "id": 1290,
+    "name": "Panic Necklace",
+    "type": "accessory",
+    "rarity": "blue",
+    "tooltip": "Taking damage temporarily boosts movement speed.",
+    "sources": [
+      "Crimson Hearts",
+      "Crimson Crates and Hematic Crates",
+      "Crafted at a Tinkerer's Workshop in Ecto Mist"
+    ],
+    "wikiSlug": "Panic_Necklace",
+    "progressionTier": "early-game"
+  },
+  {
+    "id": 982,
+    "name": "Mana Regeneration Band",
+    "type": "accessory",
+    "rarity": "blue",
+    "tooltip": "Adds 40 maximum mana, improves mana regeneration, and passively regenerates life.",
+    "sources": [
+      "Crafted at a Tinkerer's Workshop"
+    ],
+    "wikiSlug": "Mana_Regeneration_Band",
+    "progressionTier": "pre-hardmode"
+  },
+  {
+    "id": 963,
+    "name": "Black Belt",
+    "type": "accessory",
+    "rarity": "lime",
+    "tooltip": "Grants a 10% chance to dodge damaging hits.",
+    "sources": [
+      "Bone Lee (drop) in the post-Plantera Dungeon"
+    ],
+    "wikiSlug": "Black_Belt",
+    "progressionTier": "endgame",
+    "enemyDrops": [
+      "Bone Lee"
+    ]
+  },
+  {
+    "id": 739,
+    "name": "Amethyst Staff",
+    "type": "weapon",
+    "rarity": "white",
+    "tooltip": "Fires a magic shot that homes in on targets in sight. Pair with a gem robe for an additional enchantment or a matching-gem damage bonus.",
+    "sources": [
+      "Crafted at an Iron or Lead Anvil"
+    ],
+    "wikiSlug": "Amethyst_Staff",
+    "progressionTier": "early-game",
+    "damage": 15,
+    "knockback": 3.25,
+    "useTime": 37,
+    "manaCost": 7,
+    "critChance": 4
+  },
+  {
+    "id": 740,
+    "name": "Topaz Staff",
+    "type": "weapon",
+    "rarity": "white",
+    "tooltip": "Fires a magic shot that bursts when it expires. Pair with a gem robe for an additional enchantment or a matching-gem damage bonus.",
+    "sources": [
+      "Crafted at an Iron or Lead Anvil"
+    ],
+    "wikiSlug": "Topaz_Staff",
+    "progressionTier": "early-game",
+    "damage": 16,
+    "knockback": 3.5,
+    "useTime": 36,
+    "manaCost": 7,
+    "critChance": 4
+  },
+  {
+    "id": 741,
+    "name": "Sapphire Staff",
+    "type": "weapon",
+    "rarity": "blue",
+    "tooltip": "Fires a magic shot that travels as two spiraling shots. Pair with a gem robe for an additional enchantment or a matching-gem damage bonus.",
+    "sources": [
+      "Crafted at an Iron or Lead Anvil"
+    ],
+    "wikiSlug": "Sapphire_Staff",
+    "progressionTier": "early-game",
+    "damage": 18,
+    "knockback": 4,
+    "useTime": 34,
+    "manaCost": 8,
+    "critChance": 4
+  },
+  {
+    "id": 742,
+    "name": "Emerald Staff",
+    "type": "weapon",
+    "rarity": "blue",
+    "tooltip": "Fires a magic shot that carries an emerald enchantment. Pair with a gem robe for an additional enchantment or a matching-gem damage bonus.",
+    "sources": [
+      "Crafted at an Iron or Lead Anvil"
+    ],
+    "wikiSlug": "Emerald_Staff",
+    "progressionTier": "early-game",
+    "damage": 19,
+    "knockback": 4.25,
+    "useTime": 32,
+    "manaCost": 8,
+    "critChance": 4
+  },
+  {
+    "id": 743,
+    "name": "Ruby Staff",
+    "type": "weapon",
+    "rarity": "blue",
+    "tooltip": "Fires a magic shot that carries a ruby enchantment. Pair with a gem robe for an additional enchantment or a matching-gem damage bonus.",
+    "sources": [
+      "Crafted at an Iron or Lead Anvil"
+    ],
+    "wikiSlug": "Ruby_Staff",
+    "progressionTier": "early-game",
+    "damage": 18,
+    "knockback": 4.75,
+    "useTime": 28,
+    "manaCost": 9,
+    "critChance": 4
+  },
+  {
+    "id": 744,
+    "name": "Diamond Staff",
+    "type": "weapon",
+    "rarity": "green",
+    "tooltip": "Fires a magic shot that carries a diamond enchantment. Pair with a gem robe for an additional enchantment or a matching-gem damage bonus.",
+    "sources": [
+      "Crafted at an Iron or Lead Anvil"
+    ],
+    "wikiSlug": "Diamond_Staff",
+    "progressionTier": "early-game",
+    "damage": 23,
+    "knockback": 5.5,
+    "useTime": 26,
+    "manaCost": 9,
+    "critChance": 4
+  },
+  {
+    "id": 3377,
+    "name": "Amber Staff",
+    "type": "weapon",
+    "rarity": "blue",
+    "tooltip": "Fires a magic shot that carries an amber enchantment. Pair with a gem robe for an additional enchantment or a matching-gem damage bonus.",
+    "sources": [
+      "Crafted at an Iron or Lead Anvil"
+    ],
+    "wikiSlug": "Amber_Staff",
+    "progressionTier": "early-game",
+    "damage": 21,
+    "knockback": 4.75,
+    "useTime": 28,
+    "manaCost": 9,
+    "critChance": 4
+  },
+  {
+    "id": 6152,
+    "name": "Daybloom Staff",
+    "type": "weapon",
+    "rarity": "blue",
+    "tooltip": "Fires four short-range magic pellets in a spread.",
+    "sources": [
+      "Crafted by hand"
+    ],
+    "wikiSlug": "Daybloom_Staff",
+    "progressionTier": "early-game",
+    "damage": 8,
+    "knockback": 3,
+    "critChance": 4,
+    "useTime": 40,
+    "manaCost": 5
+  },
+  {
+    "id": 6153,
+    "name": "Glacier Fang",
+    "type": "weapon",
+    "rarity": "blue",
+    "tooltip": "Charges and launches icicles that arc downward.",
+    "sources": [
+      "Ice biome chests",
+      "Boreal Crates",
+      "Frozen Crates"
+    ],
+    "wikiSlug": "Glacier_Fang",
+    "progressionTier": "pre-hardmode",
+    "containerDrops": [
+      "Frozen Chest",
+      "Boreal Crate",
+      "Frozen Crate"
+    ],
+    "damage": 11,
+    "knockback": 2,
+    "critChance": 15,
+    "useTime": 24,
+    "manaCost": 10
+  },
+  {
+    "id": 6154,
+    "name": "Mystic Bloom",
+    "type": "weapon",
+    "rarity": "orange",
+    "tooltip": "Fires three drifting petals that home in on nearby enemies.",
+    "sources": [
+      "Crafted at an Iron or Lead Anvil"
+    ],
+    "wikiSlug": "Mystic_Bloom",
+    "progressionTier": "pre-hardmode",
+    "damage": 20,
+    "knockback": 3.5,
+    "critChance": 4,
+    "useTime": 42,
+    "manaCost": 20
+  },
+  {
+    "id": 4062,
+    "name": "Thunder Zapper",
+    "type": "weapon",
+    "rarity": "blue",
+    "tooltip": "Shoots a short-lived zigzag bolt.",
+    "sources": [
+      "Sandstone Chests in the Underground Desert",
+      "Oasis Crates and Mirage Crates"
+    ],
+    "wikiSlug": "Thunder_Zapper",
+    "progressionTier": "pre-hardmode",
+    "containerDrops": [
+      "Sandstone Chest",
+      "Oasis Crate",
+      "Mirage Crate"
+    ],
+    "damage": 24,
+    "knockback": 3,
+    "critChance": 4,
+    "useTime": 17,
+    "manaCost": 6
+  },
+  {
+    "id": 6155,
+    "name": "Lightning Strike",
+    "type": "weapon",
+    "rarity": "light-purple",
+    "tooltip": "Marks a target with a spark, then calls down a lightning bolt that can electrify liquids.",
+    "sources": [
+      "Crafted at a Mythril or Orichalcum Anvil"
+    ],
+    "wikiSlug": "Lightning_Strike",
+    "progressionTier": "early-hardmode",
+    "damage": 150,
+    "knockback": 10,
+    "critChance": 14,
+    "useTime": 55,
+    "manaCost": 30
+  },
+  {
+    "id": 6161,
+    "name": "Clay Bud Staff",
+    "type": "weapon",
+    "rarity": "blue",
+    "tooltip": "Summons a Clay Bud whose slams push enemies away from you.",
+    "sources": [
+      "Crafted at a Furnace"
+    ],
+    "wikiSlug": "Clay_Bud_Staff",
+    "progressionTier": "early-game",
+    "weaponStyle": "summon",
+    "critChance": 0,
+    "manaCost": 0,
+    "damage": 5,
+    "knockback": 2,
+    "useTime": 36
+  },
+  {
+    "id": 6164,
+    "name": "Ruinous Staff",
+    "type": "weapon",
+    "rarity": "light-red",
+    "tooltip": "Summons a Forbidden Ruin minion that pursues enemies and fires exploding bolts.",
+    "sources": [
+      "Crafted at a Mythril or Orichalcum Anvil"
+    ],
+    "wikiSlug": "Ruinous_Staff",
+    "progressionTier": "early-hardmode",
+    "weaponStyle": "summon",
+    "critChance": 0,
+    "manaCost": 0,
+    "damage": 40,
+    "knockback": 4,
+    "useTime": 36
+  },
+  {
+    "id": 6173,
+    "name": "Arc Surge",
+    "type": "weapon",
+    "rarity": "red",
+    "tooltip": "Rapidly chains magic lightning between nearby targets.",
+    "sources": [
+      "Martian Saucer (2% drop) during Martian Madness"
+    ],
+    "wikiSlug": "Arc_Surge",
+    "progressionTier": "endgame",
+    "enemyDrops": [
+      "Martian Saucer"
+    ],
+    "damage": 180,
+    "knockback": 4,
+    "critChance": 4,
+    "useTime": 18,
+    "manaCost": 18
+  },
+  {
+    "id": 561,
+    "name": "Light Disc",
+    "type": "weapon",
+    "rarity": "pink",
+    "tooltip": "A bouncing boomerang that can have up to six discs in flight.",
+    "sources": [
+      "Crafted at a Mythril or Orichalcum Anvil after defeating The Destroyer"
+    ],
+    "wikiSlug": "Light_Disc",
+    "progressionTier": "early-hardmode",
+    "damage": 60,
+    "knockback": 8,
+    "critChance": 4,
+    "useTime": 14
+  },
+  {
+    "id": 1227,
+    "name": "Chlorophyte Saber",
+    "type": "weapon",
+    "rarity": "lime",
+    "tooltip": "Repeated thrusts inflict Spored; melee attack speed increases their reach.",
+    "sources": [
+      "Crafted at a Mythril or Orichalcum Anvil"
+    ],
+    "wikiSlug": "Chlorophyte_Saber",
+    "progressionTier": "early-hardmode",
+    "damage": 80,
+    "knockback": 5,
+    "critChance": 4,
+    "useTime": 30
+  },
+  {
+    "id": 1226,
+    "name": "Chlorophyte Claymore",
+    "type": "weapon",
+    "rarity": "lime",
+    "tooltip": "Sweeps through enemies and can slam the ground to release damaging spores.",
+    "sources": [
+      "Crafted at a Mythril or Orichalcum Anvil"
+    ],
+    "wikiSlug": "Chlorophyte_Claymore",
+    "progressionTier": "early-hardmode",
+    "damage": 95,
+    "knockback": 6,
+    "critChance": 4,
+    "useTime": 32
+  },
+  {
+    "id": 7020,
+    "name": "Greater Mana Potion",
+    "type": "consumable",
+    "rarity": "light-red",
+    "tooltip": "Restores 200 mana.",
+    "sources": [
+      "Sold by the Wizard for 5 Silver",
+      "Biome Mimics (drop)"
+    ],
+    "wikiSlug": "Greater_Mana_Potion",
+    "progressionTier": "early-hardmode"
+  },
+  {
+    "id": 2209,
+    "name": "Super Mana Potion",
+    "type": "consumable",
+    "rarity": "light-red",
+    "tooltip": "Restores 400 mana.",
+    "sources": [
+      "Crafted at a Placed Bottle"
+    ],
+    "wikiSlug": "Super_Mana_Potion",
+    "progressionTier": "endgame"
+  },
+  {
+    "id": 4001,
+    "name": "Mana Cloak",
+    "type": "accessory",
+    "rarity": "pink",
+    "tooltip": "Magic hits can release a falling star that restores mana and grants Mana Surge.",
+    "sources": [
+      "Crafted at a Tinkerer's Workshop"
+    ],
+    "wikiSlug": "Mana_Cloak",
+    "progressionTier": "early-hardmode"
+  },
+  {
+    "id": 5577,
+    "name": "Pretty Mirror",
+    "type": "weapon",
+    "rarity": "blue",
+    "tooltip": "Thrown mirror that temporarily reduces luck near the impact.",
+    "sources": [
+      "Sold by the Stylist in a Graveyard for 1 Gold"
+    ],
+    "wikiSlug": "Pretty_Mirror",
+    "progressionTier": "pre-hardmode",
+    "damage": 13,
+    "knockback": 3,
+    "useTime": 25
+  },
+  {
+    "id": 3291,
+    "name": "Kraken",
+    "type": "weapon",
+    "rarity": "yellow",
+    "tooltip": "A yoyo surrounded by a whirlpool that sends out three waves on every fourth hit.",
+    "sources": [
+      "Duke Fishron (14.29% drop)",
+      "Duke Fishron Treasure Bag (14.29%)"
+    ],
+    "wikiSlug": "Kraken",
+    "progressionTier": "endgame",
+    "weaponStyle": "yoyo",
+    "damage": 120,
+    "knockback": 4.3,
+    "critChance": 14,
+    "useTime": 25,
+    "enemyDrops": [
+      "Duke Fishron"
+    ],
+    "containerDrops": [
+      "Duke Fishron Treasure Bag"
+    ]
+  },
+  {
+    "id": 4672,
+    "name": "Leather Whip",
+    "type": "weapon",
+    "rarity": "blue",
+    "tooltip": "Marks enemies with 4 summon tag damage.",
+    "sources": [
+      "Sold by the Zoologist for 5 Gold"
+    ],
+    "wikiSlug": "Leather_Whip",
+    "progressionTier": "early-game",
+    "weaponStyle": "whip",
+    "critChance": 0,
+    "manaCost": 0,
+    "damage": 14,
+    "knockback": 1,
+    "useTime": 30
+  },
+  {
+    "id": 4911,
+    "name": "Cool Whip",
+    "type": "weapon",
+    "rarity": "light-red",
+    "tooltip": "Tags enemies and summons a snowflake; snowflake hits do not reapply the tag.",
+    "sources": [
+      "Crafted at a Mythril or Orichalcum Anvil"
+    ],
+    "wikiSlug": "Cool_Whip",
+    "progressionTier": "early-hardmode",
+    "weaponStyle": "whip",
+    "critChance": 0,
+    "manaCost": 0,
+    "damage": 45,
+    "knockback": 1.5,
+    "useTime": 30
+  },
+  {
+    "id": 4678,
+    "name": "Durendal",
+    "type": "weapon",
+    "rarity": "pink",
+    "tooltip": "Grants a whip speed buff and marks targets for 30 extra damage on the next minion hit.",
+    "sources": [
+      "Crafted at a Mythril or Orichalcum Anvil"
+    ],
+    "wikiSlug": "Durendal",
+    "progressionTier": "early-hardmode",
+    "weaponStyle": "whip",
+    "critChance": 0,
+    "manaCost": 0,
+    "damage": 55,
+    "knockback": 2,
+    "useTime": 28
+  },
+  {
+    "id": 6156,
+    "name": "Silver Bracer",
+    "type": "accessory",
+    "rarity": "green",
+    "tooltip": "Adds one simultaneous whip tag and triples whip-tag duration.",
+    "sources": [
+      "Locked Gold Chests",
+      "Golden Lock Boxes"
+    ],
+    "wikiSlug": "Silver_Bracer",
+    "progressionTier": "pre-hardmode",
+    "containerDrops": [
+      "Locked Gold Chest",
+      "Golden Lock Box"
+    ]
+  },
+  {
+    "id": 6157,
+    "name": "Snake Band",
+    "type": "accessory",
+    "rarity": "light-red",
+    "tooltip": "Periodically adds a simultaneous swing with a second whip.",
+    "sources": [
+      "Lamia (2.5% drop) in the Underground Desert"
+    ],
+    "wikiSlug": "Snake_Band",
+    "progressionTier": "early-hardmode",
+    "enemyDrops": [
+      "Lamia"
+    ]
+  },
+  {
+    "id": 6158,
+    "name": "Mobius Strip",
+    "type": "accessory",
+    "rarity": "lime",
+    "tooltip": "Adds one simultaneous whip tag and increases whip range by 10%.",
+    "sources": [
+      "Golem (16.67% drop)",
+      "Golem Treasure Bag (16.67%)"
+    ],
+    "wikiSlug": "Mobius_Strip",
+    "progressionTier": "endgame",
+    "enemyDrops": [
+      "Golem"
+    ],
+    "containerDrops": [
+      "Golem Treasure Bag"
+    ]
+  },
+  {
+    "id": 6159,
+    "name": "Wicked Armlet",
+    "type": "accessory",
+    "rarity": "light-red",
+    "tooltip": "Allows additional simultaneous whip tags.",
+    "sources": [
+      "Cursed Hammer or Crimson Axe (4% drop)"
+    ],
+    "wikiSlug": "Wicked_Armlet",
+    "progressionTier": "early-hardmode",
+    "enemyDrops": [
+      "Cursed Hammer",
+      "Crimson Axe"
+    ]
+  },
+  {
+    "id": 6165,
+    "name": "Poison Barb",
+    "type": "accessory",
+    "rarity": "blue",
+    "tooltip": "Adds a brief Poisoned debuff to arrows you fire.",
+    "sources": [
+      "Surface Chests",
+      "Wooden Crates and Pearlwood Crates"
+    ],
+    "wikiSlug": "Poison_Barb",
+    "progressionTier": "early-game",
+    "containerDrops": [
+      "Chest",
+      "Wooden Crate",
+      "Pearlwood Crate"
+    ]
+  },
+  {
+    "id": 6166,
+    "name": "Harpy Charm",
+    "type": "accessory",
+    "rarity": "green",
+    "tooltip": "Adds 5% ranged critical chance and periodically redirects arrows toward an enemy.",
+    "sources": [
+      "Crafted at an Iron or Lead Anvil"
+    ],
+    "wikiSlug": "Harpy_Charm",
+    "progressionTier": "pre-hardmode"
+  },
+  {
+    "id": 6167,
+    "name": "Snapping Stone",
+    "type": "accessory",
+    "rarity": "orange",
+    "tooltip": "Periodically boosts ranged hits and sends out a pulse toward nearby targets.",
+    "sources": [
+      "Granite Golem or Granite Elemental (1.25% drop)"
+    ],
+    "wikiSlug": "Snapping_Stone",
+    "progressionTier": "pre-hardmode",
+    "enemyDrops": [
+      "Granite Golem",
+      "Granite Elemental"
+    ]
+  },
+  {
+    "id": 6168,
+    "name": "Chaos Cylinder",
+    "type": "accessory",
+    "rarity": "pink",
+    "tooltip": "Adds 8% ranged damage and lets you cycle how ranged weapons select ammunition.",
+    "sources": [
+      "Hallowed Mimic (20% drop)"
+    ],
+    "wikiSlug": "Chaos_Cylinder",
+    "progressionTier": "early-hardmode",
+    "enemyDrops": [
+      "Hallowed Mimic"
+    ]
+  },
+  {
+    "id": 6172,
+    "name": "Heavy Sling",
+    "type": "accessory",
+    "rarity": "pink",
+    "tooltip": "Lets you pick up a sentry and carry it while it attacks.",
+    "sources": [
+      "Ice Mimic (23.75% drop)"
+    ],
+    "wikiSlug": "Heavy_Sling",
+    "progressionTier": "early-hardmode",
+    "enemyDrops": [
+      "Ice Mimic"
+    ]
+  },
+  {
+    "id": 6162,
+    "name": "Ouroboros Ring",
+    "type": "accessory",
+    "rarity": "yellow",
+    "tooltip": "Combines simultaneous whip swings with increased whip-tag capacity.",
+    "sources": [
+      "Crafted at a Tinkerer's Workshop"
+    ],
+    "wikiSlug": "Ouroboros_Ring",
+    "progressionTier": "endgame"
+  },
+  {
+    "id": 6163,
+    "name": "Twilight Grasp",
+    "type": "accessory",
+    "rarity": "pink",
+    "tooltip": "Combines the whip-tag capacity and duration effects of its ingredients.",
+    "sources": [
+      "Crafted at a Tinkerer's Workshop"
+    ],
+    "wikiSlug": "Twilight_Grasp",
+    "progressionTier": "early-hardmode"
+  },
+  {
+    "id": 6175,
+    "name": "Scout's Sling",
+    "type": "accessory",
+    "rarity": "lime",
+    "tooltip": "Lets you carry a sentry while boosting damage and critical chance and reducing aggro.",
+    "sources": [
+      "Crafted at a Tinkerer's Workshop"
+    ],
+    "wikiSlug": "Scout%27s_Sling",
+    "progressionTier": "early-hardmode"
+  },
+  {
+    "id": 6176,
+    "name": "Templar's Sling",
+    "type": "accessory",
+    "rarity": "yellow",
+    "tooltip": "Lets you carry a sentry and boosts critical chance.",
+    "sources": [
+      "Crafted at a Tinkerer's Workshop"
+    ],
+    "wikiSlug": "Templar%27s_Sling",
+    "progressionTier": "endgame"
+  },
+  {
+    "id": 6177,
+    "name": "Royal Guard's Harness",
+    "type": "accessory",
+    "rarity": "light-purple",
+    "tooltip": "Lets you carry a sentry and grants immunity to knockback.",
+    "sources": [
+      "Crafted at a Tinkerer's Workshop"
+    ],
+    "wikiSlug": "Royal_Guard%27s_Harness",
+    "progressionTier": "early-hardmode",
+    "defense": 1
+  },
+  {
+    "id": 6178,
+    "name": "Pyroclastic Stone",
+    "type": "accessory",
+    "rarity": "light-red",
+    "tooltip": "Melee hits inflict Hellfire; periodically, melee or ranged hits also trigger explosive slashes.",
+    "sources": [
+      "Crafted at a Tinkerer's Workshop"
+    ],
+    "wikiSlug": "Pyroclastic_Stone",
+    "progressionTier": "pre-hardmode"
+  },
+  {
+    "id": 6179,
+    "name": "Armlet Of Ruin",
+    "type": "accessory",
+    "rarity": "pink",
+    "tooltip": "Combines extra whip-tag capacity with a periodic damaging pulse.",
+    "sources": [
+      "Crafted at a Tinkerer's Workshop"
+    ],
+    "wikiSlug": "Armlet_Of_Ruin",
+    "progressionTier": "early-hardmode"
+  },
+  {
+    "id": 6180,
+    "name": "Seraph Necklace",
+    "type": "accessory",
+    "rarity": "pink",
+    "tooltip": "Periodically redirects arrows and doubles post-hit invulnerability duration.",
+    "sources": [
+      "Crafted at a Tinkerer's Workshop"
+    ],
+    "wikiSlug": "Seraph_Necklace",
+    "progressionTier": "early-hardmode"
+  },
+  {
+    "id": 6181,
+    "name": "Phoenix Quiver",
+    "type": "accessory",
+    "rarity": "light-purple",
+    "tooltip": "Redirects arrows, improves arrow performance, and turns wooden arrows into flaming arrows.",
+    "sources": [
+      "Crafted at a Tinkerer's Workshop"
+    ],
+    "wikiSlug": "Phoenix_Quiver",
+    "progressionTier": "early-hardmode"
+  },
+  {
+    "id": 6182,
+    "name": "Wicked Claws",
+    "type": "accessory",
+    "rarity": "light-red",
+    "tooltip": "Combines extra whip-tag capacity with increased melee speed and autoswing.",
+    "sources": [
+      "Crafted at a Tinkerer's Workshop"
+    ],
+    "wikiSlug": "Wicked_Claws",
+    "progressionTier": "early-hardmode"
+  },
+  {
+    "id": 6183,
+    "name": "Silver Shield",
+    "type": "accessory",
+    "rarity": "orange",
+    "tooltip": "Grants knockback and burning-block immunity, adds a whip-tag slot, and triples tag duration.",
+    "sources": [
+      "Crafted at a Tinkerer's Workshop"
+    ],
+    "wikiSlug": "Silver_Shield",
+    "progressionTier": "pre-hardmode",
+    "defense": 2
+  },
+  {
+    "id": 6184,
+    "name": "Sweet Barb",
+    "type": "accessory",
+    "rarity": "orange",
+    "tooltip": "Adds poison and a chance to spawn bees on arrow hits; taking damage grants Honey and releases bees.",
+    "sources": [
+      "Crafted at a Tinkerer's Workshop"
+    ],
+    "wikiSlug": "Sweet_Barb",
+    "progressionTier": "pre-hardmode"
+  },
+  {
+    "id": 6185,
+    "name": "Catalyst Band",
+    "type": "accessory",
+    "rarity": "pink",
+    "tooltip": "Adds poison to arrows and shortens Potion Sickness.",
+    "sources": [
+      "Crafted at a Tinkerer's Workshop"
+    ],
+    "wikiSlug": "Catalyst_Band",
+    "progressionTier": "early-hardmode"
+  },
+  {
+    "id": 6186,
+    "name": "Druidic Serpent Cloak",
+    "type": "accessory",
+    "rarity": "pink",
+    "tooltip": "Adds occasional dual whip swings and drops stars when you take damage.",
+    "sources": [
+      "Crafted at a Tinkerer's Workshop"
+    ],
+    "wikiSlug": "Druidic_Serpent_Cloak",
+    "progressionTier": "early-hardmode"
+  },
+  {
+    "id": 6187,
+    "name": "Crossed Heart Necklace",
+    "type": "accessory",
+    "rarity": "pink",
+    "tooltip": "Taking damage grants a speed boost and longer invulnerability.",
+    "sources": [
+      "Crafted at a Tinkerer's Workshop"
+    ],
+    "wikiSlug": "Crossed_Heart_Necklace",
+    "progressionTier": "early-hardmode"
+  },
+  {
+    "id": 6188,
+    "name": "Restoration Shield",
+    "type": "accessory",
+    "rarity": "green",
+    "tooltip": "Grants knockback immunity and improves maximum mana, mana regeneration, and life regeneration.",
+    "sources": [
+      "Crafted at a Tinkerer's Workshop"
+    ],
+    "wikiSlug": "Restoration_Shield",
+    "progressionTier": "pre-hardmode",
+    "defense": 1
+  },
+  {
+    "id": 6189,
+    "name": "Mystic Arts Sash",
+    "type": "accessory",
+    "rarity": "yellow",
+    "tooltip": "Combines mana and life regeneration bonuses with a chance to dodge.",
+    "sources": [
+      "Crafted at a Tinkerer's Workshop"
+    ],
+    "wikiSlug": "Mystic_Arts_Sash",
+    "progressionTier": "endgame"
+  },
+  {
+    "id": 6192,
+    "name": "Kinship Peach",
+    "type": "material",
+    "rarity": "lime",
+    "tooltip": "Crafting material.",
+    "sources": [
+      "Crafted at a Crystal Ball after defeating a mechanical boss"
+    ],
+    "wikiSlug": "Kinship_Peach",
+    "progressionTier": "early-hardmode"
+  },
+  {
+    "id": 6191,
+    "name": "Little Kinship Peach",
+    "type": "material",
+    "rarity": "pink",
+    "tooltip": "Crafting material.",
+    "sources": [
+      "Crafted at a Crystal Ball using any eligible fruit"
+    ],
+    "wikiSlug": "Little_Kinship_Peach",
+    "progressionTier": "early-hardmode"
+  },
+  {
+    "id": 6148,
+    "name": "Trusty Cattiva",
+    "type": "weapon",
+    "rarity": "pink",
+    "tooltip": "An upgraded Cattiva that moves faster and stays close to enemies while attacking.",
+    "sources": [
+      "Crafted by hand with a Kinship Peach"
+    ],
+    "wikiSlug": "Cattiva#Trusty_Cattiva",
+    "progressionTier": "early-hardmode",
+    "damage": 22,
+    "weaponStyle": "summon",
+    "critChance": 0,
+    "manaCost": 0,
+    "knockback": 2,
+    "useTime": 15
+  },
+  {
+    "id": 6149,
+    "name": "Trusty Foxparks",
+    "type": "weapon",
+    "rarity": "light-red",
+    "tooltip": "An upgraded Foxparks that attacks from farther away and periodically splits its fireballs.",
+    "sources": [
+      "Crafted by hand with a Kinship Peach"
+    ],
+    "wikiSlug": "Foxparks#Trusty_Foxparks",
+    "progressionTier": "early-hardmode",
+    "damage": 40,
+    "weaponStyle": "summon",
+    "critChance": 0,
+    "manaCost": 0,
+    "knockback": 3,
+    "useTime": 15
+  },
+  {
+    "id": 6150,
+    "name": "Trusty Chillet",
+    "type": "accessory",
+    "rarity": "blue",
+    "tooltip": "A faster, higher-jumping Chillet mount with a stronger Rocket Slam.",
+    "sources": [
+      "Crafted by hand with a Little Kinship Peach"
+    ],
+    "wikiSlug": "Trusty_Chillet",
+    "progressionTier": "early-hardmode"
+  },
+  {
+    "id": 6151,
+    "name": "Trusty Chillet Ignis",
+    "type": "accessory",
+    "rarity": "pink",
+    "tooltip": "A faster, higher-jumping Chillet Ignis mount with a stronger Rocket Slam.",
+    "sources": [
+      "Crafted by hand with a Little Kinship Peach"
+    ],
+    "wikiSlug": "Trusty_Chillet_Ignis",
+    "progressionTier": "early-hardmode"
+  },
+  {
+    "id": 6174,
+    "name": "Trusty Digtoise",
+    "type": "misc",
+    "rarity": "orange",
+    "tooltip": "Mines faster and can break blocks that your strongest pickaxe or drill can break.",
+    "sources": [
+      "Crafted by hand with a Little Kinship Peach"
+    ],
+    "wikiSlug": "Digtoise#Trusty_Digtoise",
+    "progressionTier": "early-hardmode"
+  },
+  {
+    "id": 6147,
+    "name": "Giant Tiki",
+    "type": "furniture",
+    "rarity": "blue",
+    "tooltip": "Placeable decoration with three selectable designs.",
+    "sources": [
+      "Sold by the Witch Doctor in the Jungle for 25 Silver"
+    ],
+    "wikiSlug": "Giant_Tiki",
+    "progressionTier": "pre-hardmode"
+  },
+  {
+    "id": 6190,
+    "name": "Guide to Old World Parkour",
+    "type": "misc",
+    "rarity": "red",
+    "tooltip": "Restores several older movement techniques while carried.",
+    "sources": [
+      "Crafted at an Ancient Manipulator"
+    ],
+    "wikiSlug": "Guide_to_Old_World_Parkour",
     "progressionTier": "endgame"
   }
 ]

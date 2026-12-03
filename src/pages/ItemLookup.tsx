@@ -90,6 +90,10 @@ function getItemClassBucket(item: Item): Exclude<ItemClassFilter, 'all'> {
     return 'utility'
   }
 
+  if (item.weaponStyle === 'summon' || item.weaponStyle === 'whip') return 'summoner'
+  if (item.weaponStyle === 'ranged') return 'ranged'
+  if (item.weaponStyle === 'yoyo') return 'melee'
+
   if ((item.manaCost ?? 0) > 0 && (item.critChance ?? 0) === 0) {
     if (lower.includes('staff') || lower.includes('whip') || lower.includes('summon')) {
       return 'summoner'

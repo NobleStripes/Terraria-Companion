@@ -1152,6 +1152,7 @@
       "Golem Relic",
       "Golem Trophy",
       "Heat Ray",
+      "Mobius Strip",
       "Picksaw",
       "Possessed Hatchet",
       "Staff of Earth",
@@ -1252,6 +1253,7 @@
       "Duke Fishron Trophy",
       "Fishron Wings",
       "Flairon",
+      "Kraken",
       "Razorblade Typhoon",
       "Tsunami",
       "Tempest Staff"
@@ -1411,7 +1413,7 @@
         ]
       }
     ],
-    "strategy": "Empress of Light is a highly mobile boss with elaborate attack patterns. She fires beams, summons phantasmal spheres, and has sweeping sword attacks. For the Terraprisma (best summon weapon), she must be killed entirely during the day — but all daytime attacks one-shot you. This requires near-perfect dodge skill or specific cheese strategies.",
+    "strategy": "Empress of Light uses patterned beams, projectiles, and sweeping attacks. Dodge the bright sections of Everlasting Rainbow; most of the faded trail no longer deals damage. To obtain Terraprisma, deal all damage during daytime, when her attacks can kill you in one hit.",
     "tips": [
       "For daytime kill (Terraprisma), practice her patterns in nighttime first",
       "Her attacks follow visible patterns — learn the tells",
@@ -1610,11 +1612,11 @@
         ]
       }
     ],
-    "strategy": "Moon Lord is the final boss. He has three eyes: two on his hands and one on his forehead. Each eye has a core that must be destroyed when it opens. After all three eyes are destroyed, his core on his chest is exposed — destroy it to win. He fires phantasmal bolts, true eye beams, and summons True Eyes of Cthulhu when defeated. Constant movement and maximum gear are required.",
+    "strategy": "Damage Moon Lord's open hand and forehead eyes to expose his chest core. Destroyed eyes release True Eyes of Cthulhu. Neither Moon Lord nor the True Eyes deal contact damage, but their coordinated projectile and beam attacks still make staying mobile important.",
     "tips": [
       "Destroy both hand eyes first, then the forehead eye",
       "The Vortex Beater or Phantasm (ranged) are top-tier here",
-      "Keep a large arena — he spawns True Eyes of Cthulhu at the end",
+      "Keep a large arena — each destroyed eye releases a True Eye of Cthulhu",
       "Buff up with every possible potion",
       "The Nurse NPC can be used for emergency healing during the fight"
     ],
@@ -1622,7 +1624,7 @@
       "arena": "Prepare an endgame lane with nurse access, regen objects, and teleport fallback if desired.",
       "mobility": "Keep movement smooth and predictable to avoid crossing simultaneous true-eye beams.",
       "buffs": "Use full endgame buff stack including food and class amplifiers before summon.",
-      "dangerWindows": "Synchronized beam and projectile windows punish greedy positioning near multiple eyes.",
+      "dangerWindows": "Move as soon as the deathray winds up; it locks its aim early and starts dealing damage after the first second.",
       "execution": "Break outer eyes methodically, then focus the core while preserving survival cooldowns."
     }
   }

@@ -68,3 +68,33 @@ test('data-index: total recipes indexed by result equals recipes array length', 
   const totalIndexed = Array.from(recipesByResult.values()).reduce((sum, bucket) => sum + bucket.length, 0)
   assert.equal(totalIndexed, recipes.length)
 })
+
+test('data-index: Daybloom Staff is crafted by hand with the Desktop recipe', () => {
+  const staff = items.find((item) => item.name === 'Daybloom Staff')
+  assert.ok(staff)
+  const [recipe] = recipesByResult.get(staff.id) ?? []
+  assert.ok(recipe)
+  assert.equal(recipe.station, 'By Hand')
+  assert.equal(recipe.resultQuantity, 1)
+  assert.deepEqual(
+    Object.fromEntries(recipe.ingredients.map(({ itemId, quantity }) => {
+      const ingredient = itemsById.get(itemId)
+      assert.ok(ingredient, `Unknown ingredient ID ${itemId}`)
+      assert.ok(recipesByIngredient.get(itemId)?.includes(recipe))
+      return [ingredient.name, quantity]
+    })),
+    { Daybloom: 3, Gel: 5, Wood: 12 },
+  )
+})
+
+test('data-index: Amethyst Staff uses the reduced bar cost at the anvil', () => {
+  const staff = items.find((item) => item.name === 'Amethyst Staff')
+  assert.ok(staff)
+  const [recipe] = recipesByResult.get(staff.id) ?? []
+  assert.ok(recipe)
+  assert.equal(recipe.station, 'Iron Anvil')
+  assert.deepEqual(
+    recipe.ingredients.map(({ itemId, quantity }) => [itemsById.get(itemId)?.name, quantity]),
+    [['Copper Bar', 7], ['Amethyst', 8]],
+  )
+})

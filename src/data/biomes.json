@@ -216,7 +216,7 @@
     "hardmodeOnly": false,
     "resources": ["Cobweb", "Spider Fang (Hardmode)"],
     "commonEnemies": ["Wall Creeper", "Black Recluse (Hardmode)"],
-    "uniqueFeatures": ["Stylist rescue location", "Spider Fang farming in Hardmode", "Spider Staff/Armor crafting"],
+    "uniqueFeatures": ["Stylist rescue location", "Spider Fang farming in Hardmode", "Spider Staff/Armor crafting", "Creepy crawlies generates more Spider Nests", "Arachnophobia prevents Spider Nests and spider enemies"],
     "happyNpcs": []
   }
 ]

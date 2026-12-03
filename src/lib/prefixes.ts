@@ -29,6 +29,11 @@ function getWeaponCategories(item: Item): Array<NonNullable<Prefix['weaponCatego
     return []
   }
 
+  if (item.weaponStyle === 'summon') return ['summon']
+  if (item.weaponStyle === 'whip') return ['melee-swing']
+  if (item.weaponStyle === 'ranged') return ['ranged']
+  if (item.weaponStyle === 'yoyo') return []
+
   const lowerName = item.name.toLowerCase()
 
   if (/(yoyo|boomerang|flail|spear|javelin|bananarang|disc)/.test(lowerName)) {

@@ -100,7 +100,7 @@ export const stagedBuilds: StagedBuildsByClass = {
       weapon: 'Space Gun',
       accessories: ['Band of Regeneration', 'Cloud in a Bottle', 'Hermes Boots'],
       note: 'Early mana-efficient setup to unlock smooth magic progression.',
-      why: ['Low-friction mana usage allows longer fights without potion drain.'],
+      why: ['Mana now regenerates during attacks; pause to recover faster rather than fighting at the reduced attack speed you get when short on mana.'],
     },
     {
       stage: 'Pre-Hardmode',
@@ -142,7 +142,7 @@ export const stagedBuilds: StagedBuildsByClass = {
       weapon: 'Imp Staff',
       accessories: ['Feral Claws', 'Spectre Boots', 'Obsidian Shield'],
       note: 'Comfortable pre-Hardmode summon progression before spider gear.',
-      why: ['Whip support adds meaningful DPS without dropping safety.'],
+      why: ['Whip tags boost minion hits. Equip a Silver Bracer or Silver Shield after Skeletron to keep two tags active at a time.'],
     },
     {
       stage: 'Early Hardmode',
